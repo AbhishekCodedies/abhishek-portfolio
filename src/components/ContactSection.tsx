@@ -44,7 +44,9 @@ export function ContactSection() {
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
               <a
-                href={`mailto:${PERSONAL_INFO.email}`}
+                href={`mailto:${PERSONAL_INFO.email}?subject=${encodeURIComponent(
+                  "Portfolio Inquiry - Abhishek Kumar"
+                )}`}
                 className="inline-flex items-center justify-center gap-2.5 rounded-full bg-[#F8FAFC] px-6 py-3 text-sm font-semibold text-[#080F1E] shadow-lg transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#00D9E8] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00D9E8]"
               >
                 <Mail className="h-4 w-4 shrink-0" aria-hidden="true" />
