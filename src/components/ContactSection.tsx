@@ -5,6 +5,9 @@ import { GithubIcon, LinkedinIcon } from "@/components/ui/BrandIcons";
 import { Reveal } from "@/components/ui/MotionPrimitives";
 import { PERSONAL_INFO } from "@/data/portfolio";
 
+const GMAIL_COMPOSE_URL =
+  "https://mail.google.com/mail/?view=cm&fs=1&to=abhishekcse556@gmail.com&su=Portfolio%20Inquiry%20-%20Abhishek%20Kumar";
+
 export function ContactSection() {
   return (
     <section id="contact" className="scroll-mt-24 py-14 sm:py-16">
@@ -44,9 +47,9 @@ export function ContactSection() {
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
               <a
-                href={`mailto:${PERSONAL_INFO.email}?subject=${encodeURIComponent(
-                  "Portfolio Inquiry - Abhishek Kumar"
-                )}`}
+                href={GMAIL_COMPOSE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2.5 rounded-full bg-[#F8FAFC] px-6 py-3 text-sm font-semibold text-[#080F1E] shadow-lg transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#00D9E8] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00D9E8]"
               >
                 <Mail className="h-4 w-4 shrink-0" aria-hidden="true" />
