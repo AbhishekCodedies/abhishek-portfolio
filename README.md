@@ -2,6 +2,10 @@
 
 Personal portfolio website for **Abhishek Kumar** (**Software Developer | Data Analyst**), built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS**, **Framer Motion**, and **Lucide React**.
 
+## Live Demo
+
+Visit the live deployed portfolio: [https://abhishek-portfolio-indol-beta.vercel.app](https://abhishek-portfolio-indol-beta.vercel.app)
+
 ## Tech Stack
 
 - **Framework:** Next.js 16 (App Router)
@@ -50,7 +54,7 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+Visit [https://abhishek-portfolio-indol-beta.vercel.app](https://abhishek-portfolio-indol-beta.vercel.app) in your browser.
 
 ### Production Verification
 
