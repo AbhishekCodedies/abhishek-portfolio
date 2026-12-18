@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --bg-main: #080f1e;
+  --bg-secondary: #101d32;
+  --bg-card: #13233a;
+  --accent-primary: #00d9e8;
+  --accent-secondary: #36e6d2;
+  --text-primary: #f8fafc;
+  --text-secondary: #a9b8ca;
+  --border-cyan: rgba(0, 217, 232, 0.18);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-main);
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: rgba(0, 217, 232, 0.28);
+  color: #f8fafc;
+}
+
+.font-mono {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+/* Subtle engineering grid overlay */
+.bg-engineering-grid {
+  background-image:
+    linear-gradient(to right, rgba(0, 217, 232, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 217, 232, 0.045) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080f1e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(169, 184, 202, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 217, 232, 0.5);
+}
